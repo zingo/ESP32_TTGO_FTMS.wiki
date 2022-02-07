@@ -1,2 +1,1 @@
-Welcome to the ESP32_TTGO_FTMS wiki!
-eew
+Please go to https://github.com/lefty01/ESP32_TTGO_FTMS/wiki
